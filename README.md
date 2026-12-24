@@ -10,19 +10,27 @@ AI agents that can be trusted with tools.
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+<a href="https://github.com/AbderrhmanAbdellatif/toolcue"><img src="assets/toolcue.svg" width="100%" alt=""></a>
+<h3><a href="https://github.com/AbderrhmanAbdellatif/toolcue">toolcue</a></h3>
+Finds the right tool for an AI agent that has hundreds of them, with no model and no network, in English, Arabic and Chinese. On <a href="https://crates.io/crates/toolcue">crates.io</a> and <a href="https://pypi.org/project/toolcue/">PyPI</a>.
+<br><br><sub>Rust · Python · MCP</sub>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/AbderrhmanAbdellatif/us-market-assistant"><img src="assets/check.svg" width="100%" alt=""></a>
 <h3><a href="https://github.com/AbderrhmanAbdellatif/us-market-assistant">US Market Assistant</a></h3>
 An OpenAI model answers questions about US stocks. Then plain code checks the answer: facts without a source are removed, and an answer that is surer than its data is refused.
 <br><br><sub>Python · OpenAI · Streamlit</sub>
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/AbderrhmanAbdellatif/Atlas-AI"><img src="assets/atlas.svg" width="100%" alt=""></a>
 <h3><a href="https://github.com/AbderrhmanAbdellatif/Atlas-AI">Atlas AI</a></h3>
 Tests trading rules on real past crypto prices, with fees, and says whether simply holding the coin was better. Simulation only: it has no code that places an order.
 <br><br><sub>Python · FastAPI · PostgreSQL · React</sub>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://github.com/AbderrhmanAbdellatif/twinfusion"><img src="assets/twin.svg" width="100%" alt=""></a>
 <h3><a href="https://github.com/AbderrhmanAbdellatif/twinfusion">TwinFusion</a></h3>
 PhD research. A model that finds code doing the same job, even when it is written differently, with late interaction and cross-attention.
